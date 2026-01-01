@@ -1,0 +1,34 @@
+## Java Ignores ##
+*.class
+*.jar
+*.war
+*.ear
+
+## IntelliJ Ignores ##
+.idea
+out/
+.idea_modules/
+
+## Eclipse Ignores ##
+.settings/
+bin/
+tmp/
+.metadata
+.classpath
+.project
+*.tmp
+*.bak
+*.swp
+local.properties
+.loadpath
+.factorypath
+
+## OS Ignores ##
+.DS_Store
+.log
+.html
+.txt
+
+## Gradle Ignores ##
+build/
+.gradle/
